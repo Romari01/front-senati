@@ -1,0 +1,108 @@
+/* Fondo elegante con degradado suave */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #1f1c2c, #928dab);
+    height: 100vh;
+}
+
+/* Contenedor centrado */
+.login-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Tarjeta del login */
+.login-card {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(12px);
+    padding: 40px;
+    width: 350px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    color: #ffffff;
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Animación suave */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Título */
+.login-card h2 {
+    margin-bottom: 20px;
+    font-weight: 600;
+    color: #f1f1f1;
+    letter-spacing: 1px;
+}
+
+/* Grupos de inputs */
+.input-group {
+    text-align: left;
+    margin-bottom: 18px;
+}
+
+.input-group label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #e7e7e7;
+}
+
+/* Inputs modernos */
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.25);
+    color: #ffffff;
+    font-size: 15px;
+    outline: none;
+    transition: 0.2s;
+}
+
+/* Efecto al enfocar */
+.input-group input:focus {
+    background: rgba(255, 255, 255, 0.35);
+    box-shadow: 0 0 8px #ffffff6a;
+}
+
+/* Botón elegante */
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #5e60ce, #7400b8);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+/* Hover */
+.login-btn:hover {
+    transform: scale(1.04);
+    box-shadow: 0 5px 15px rgba(117, 0, 184, 0.5);
+}
+
+/* Click */
+.login-btn:active {
+    transform: scale(0.97);
+}
